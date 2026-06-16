@@ -1,0 +1,41 @@
+<svg width="220" height="240" viewBox="0 0 220 240" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Liberi Seguros">
+  <defs>
+    <clipPath id="ovalClip">
+      <ellipse cx="110" cy="100" rx="62" ry="74"/>
+    </clipPath>
+  </defs>
+
+  <!-- Oval body -->
+  <ellipse cx="110" cy="100" rx="70" ry="82" fill="#9E2A33"/>
+  <ellipse cx="110" cy="100" rx="62" ry="74" fill="#1B4FA8"/>
+
+  <!-- Sun rays peeking above oval -->
+  <g transform="translate(110,22)">
+    <g fill="#E2A93B">
+      <rect x="-2" y="-18" width="4" height="13" rx="2"/>
+      <rect x="-2" y="-18" width="4" height="13" rx="2" transform="rotate(22)"/>
+      <rect x="-2" y="-18" width="4" height="13" rx="2" transform="rotate(44)"/>
+      <rect x="-2" y="-18" width="4" height="13" rx="2" transform="rotate(66)"/>
+      <rect x="-2" y="-18" width="4" height="13" rx="2" transform="rotate(-22)"/>
+      <rect x="-2" y="-18" width="4" height="13" rx="2" transform="rotate(-44)"/>
+      <rect x="-2" y="-18" width="4" height="13" rx="2" transform="rotate(-66)"/>
+    </g>
+    <path d="M -19 1 A 19 19 0 0 1 19 1 Z" fill="#9E2A33"/>
+  </g>
+
+  <!-- Winding road -->
+  <g clip-path="url(#ovalClip)">
+    <path d="M 70 165 C 95 130, 80 110, 110 90 S 145 60, 130 25"
+          fill="none" stroke="#FFFFFF" stroke-width="16" stroke-linecap="round"/>
+    <path d="M 70 165 C 95 130, 80 110, 110 90 S 145 60, 130 25"
+          fill="none" stroke="#1B4FA8" stroke-width="2" stroke-dasharray="6 9" stroke-linecap="round"/>
+  </g>
+
+  <!-- Wordmark -->
+  <text x="110" y="205" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-weight="800" font-size="34" fill="#9E2A33" letter-spacing="2">LIBERI</text>
+  <g>
+    <line x1="40" y1="226" x2="62" y2="226" stroke="#8A8D93" stroke-width="3" stroke-linecap="round"/>
+    <text x="110" y="231" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-weight="700" font-size="18" fill="#7C7F86" letter-spacing="6">SEGUROS</text>
+    <line x1="158" y1="226" x2="180" y2="226" stroke="#8A8D93" stroke-width="3" stroke-linecap="round"/>
+  </g>
+</svg>
